@@ -9,6 +9,16 @@
 
 ## About Laravel
 
+### Project Documentation
+
+This application includes comprehensive docs for routes, controllers, components, and API usage. See the `docs/` folder:
+
+- `docs/routes.md` — Web and API routes inventory
+- `docs/controllers.md` — Public controller methods and mappings
+- `docs/components.md` — Vue components and usage
+- `docs/api.md` — Examples and usage instructions
+
+
 Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
 
 - [Simple, fast routing engine](https://laravel.com/docs/routing).
